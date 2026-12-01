@@ -47,7 +47,8 @@ Likewise the default value is  `-1` unless specified.
 (cosmo-is_cosmological)=
 ### `Is_cosmological`
 
-Flag for whether this snapshot represents a cosmological simulation. Default is `0/False`.  
+Flag for whether this snapshot represents a cosmological simulation.
+Default is `0/False`.  
 If it is cosmological, the marked fields are also considered to be required. 
 If false, the marked fields can use the provided default values, however we recommend using the actual values, if possible.
 
@@ -66,16 +67,24 @@ Vacuum energy density ($\Omega_{\Lambda}$) at $z=0$ in units of the critical den
 ### `h`
 
 Gives $h$, the Hubble Constant in units of $100 \text{ km}\text{s}^{-1}\text{Mpc}^{-1}$, thus $H_0=100h$ (see [](#cosmo-H0)).
+Defaults to 1 if not provided.
 
 (cosmo-redshift)=       
 ### `Redshift`
 
-The cosmological redshift ($z$) of this snapshot. Defaults to -1.  Only well-defined if simulation is cosmological and/or [`/Header.Time`](#header-time)=0. Should be identical to [`/Header.Redshift`](#header-redshift), if present. See also [](#cosmo-scale-factor).
+The cosmological redshift ($z$) of this snapshot.
+Defaults to 0.
+Only well-defined if simulation is cosmological and/or [`/Header.Time`](#header-time)=0. 
+Should be identical to [`/Header.Redshift`](#header-redshift), if present. 
+See also [](#cosmo-scale-factor).
 
 (cosmo-scale-factor)=          
 ### `Scale-factor`
 
-The cosmological scale-factor of this snapshot, defined $a=\frac{a_0}{(1+z)}$. Only well-defined if simulation is cosmological and/or [`/Header.Time`](#header-time)=0. See also [](#cosmo-redshift).
+The cosmological scale-factor of this snapshot, defined $a=\frac{a_0}{(1+z)}$.
+Only well-defined if simulation is cosmological and/or [`/Header.Time`](#header-time)=0.
+Defaults to 1.
+See also [](#cosmo-redshift).
 
 (cosmo-bigH)=
 ### `H`
@@ -85,7 +94,8 @@ Gives $H$, the Hubble Parameter, as defined in the (1st) Friedmann equation: $H^
 (cosmo-H0)=
 ### `H0`
 
-Gives $H_0$, the Hubble Constant in units of $\text{ km}\text{s}^{-1}\text{Mpc}^{-1}$, so $H_0=100 h$. (see [](#cosmo-littleh)).
+Gives $H_0$, the Hubble Constant in units of $\text{ km}\text{s}^{-1}\text{Mpc}^{-1}$, so $H_0=100 h$.
+(see [](#cosmo-littleh)).
 
 (cosmo-critical_density)=
 ### `Critical_density`
