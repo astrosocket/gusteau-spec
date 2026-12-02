@@ -52,8 +52,11 @@ A non-exclusive list of possible values is provided here:
 
 The `Source` field should correspond to one of
 1. `GUSTEAUvX.Y.Z`, where `X.Y.Z`  are the `Major.Minor.Patch` version numbers (so a snapshot following the format in this document would be `GUSTEAUv0.3.0`)
-2. The [translations][translations] provided with Project GUSTEAU. See the [list](https://) of provided translations.
-3. The full file path of a custom `.translation` file. So a `GizmoR2020.translation` file would be e.g. `/Data/user012345/GizmoR2020.translation`
+2. The [translations](#translations) provided with Project GUSTEAU. 
+    For example, `illustrisTNG` for a translation via the IllustrisTNG style file.
+    See the [list](https://gusteau-translate.readthedocs.io/en/latest/Users-Guide/Reference/styles/) of provided translations.
+3. The full file path of a custom style file.
+    So a `GizmoR2020.yml` file would be e.g. `/Data/user012345/GizmoR2020.yml`
 
 (header-source_style_file)=
 ### `Source_style_file`

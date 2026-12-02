@@ -17,7 +17,7 @@ Translating
 
 Translator
 : Program or script to convert snapshots into the GUSTEAU format. 
-  Project GUSTEAU is working on [gusteau-translate](https://github.com/astrosocket/gusteau-translate), but simulation developers and third-parties may create their own.
+  Project GUSTEAU is working on [gusteau-translate](https://gusteau-translate.readthedocs.io), but simulation developers and third-parties may create their own.
 
 
 Translation
@@ -26,4 +26,4 @@ Translation
 
 :::
 
-For an example translator and translations, check out [gusteau-translate](https://github.com/astrosocket/gusteau-translate).
+For an example translator and translations, check out [gusteau-translate](https://gusteau-translate.readthedocs.io)([repo](https://github.com/astrosocket/gusteau-translate)).
