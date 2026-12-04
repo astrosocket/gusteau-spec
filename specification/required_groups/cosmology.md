@@ -9,6 +9,7 @@ Other fields may be required (see [](#cosmo-is_cosmological)) and all other fiel
 
 We don't include a types column as all fields are `number`s, unless otherwise marked.
 Likewise the default value is  `-1` unless specified.
+A number of fields use defaults from the Planck 2015 results (Table 4, TT+TE+EE+loP+lensing+ext, @Planck2015).
 
 | Name                   | Required if cosmological | Link                              |
 | ---------------------- | :----------------------: | --------------------------------- |
@@ -56,18 +57,19 @@ If false, the marked fields can use the provided default values, however we reco
 ### `Omega_matter`
 
 Matter density ($\Omega_M$, not $\Omega_{M}h^2$) at $z=0$ in units of the critical density.
-
+Default value is $\Omega_M=0.3075$ [@Planck2015].
 
 (cosmo-omega_lambda)=
 ### `Omega_lambda`
 
 Vacuum energy density ($\Omega_{\Lambda}$) at $z=0$ in units of the critical density.
+Default value is $\Omega_{\Lambda}=0.6911$ [@Planck2015].
 
 (cosmo-littleH)=
 ### `h`
 
 Gives $h$, the Hubble Constant in units of $100 \text{ km}\text{s}^{-1}\text{Mpc}^{-1}$, thus $H_0=100h$ (see [](#cosmo-H0)).
-Defaults to 1 if not provided.
+Default value is $h=0.6774$ [@Planck2015].
 
 (cosmo-redshift)=       
 ### `Redshift`
@@ -96,6 +98,7 @@ Gives $H$, the Hubble Parameter, as defined in the (1st) Friedmann equation: $H^
 
 Gives $H_0$, the Hubble Constant in units of $\text{ km}\text{s}^{-1}\text{Mpc}^{-1}$, so $H_0=100 h$.
 (see [](#cosmo-littleh)).
+Defaults to $H_0=67.74$ [@Planck2015].
 
 (cosmo-critical_density)=
 ### `Critical_density`
@@ -141,29 +144,33 @@ The effective number of neutrinos.
 
 Baryonic matter density ($\Omega_b$, not $\Omega_{b}h^2$) at $z=0$ in units of the critical density. 
 Note that $\Omega_M=\Omega_b + \Omega_{DM}$.
+Default value is $\Omega_b=0.0486$ [@Planck2015].
 
 (cosmo-omega_darkmatter)=
 ### `Omega_darkmatter`
 
 Dark matter density ($\Omega_{DM}$, not $\Omega_{DM}h^2$) at $z=0$ in units of the critical density. 
 Note that $\Omega_M=\Omega_b + \Omega_{DM}$
-
+Default value is $\Omega_{DM}=0.2589$ [@Planck2015].
 
 (cosmo-omega_radiation)=    
 ### `Omega_radiation`
 
 Relativistic/radiation density ($\Omega_{r}\equiv\Omega_{\gamma}$, not $\Omega_{r}h^2$) at $z=0$ in units of the critical density.
+Default value is $\Omega_{r}=5.389\times10^{-5}$ [@Planck2015].
 
 (cosmo-omega_curvature)=        
 ### `Omega_curvature`
 
 Curvature "density" ($\Omega_k$, not $\Omega_{k}h^2$) at $z=0$ in units of the critical density.
 Note: $\Omega_k=1-(\Omega_M+\Omega_{r}+\Omega_{\Lambda})$
+Default value is $\Omega_{\Lambda}=0.0$ [@Planck2015].
 
 (cosmo-t_cmb_0_si)=
 ### `T_CMB_0_SI`
 
 Temperature of the Cosmic Microwave Background at $z=0$ in Kelvin.
+Default value is $T_{CMB,0}=2.7255$ K [@Planck2015].
 
 
 (cosmo-t_cmb_0)=
