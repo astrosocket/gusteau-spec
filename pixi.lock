@@ -179,7 +179,7 @@ environments:
       - conda: https://conda.anaconda.org/conda-forge/noarch/tzdata-2026c-h151e31d_0.conda
       - pypi: https://files.pythonhosted.org/packages/54/c8/12811c9b48fde162bb72b6f2e78fada9a247a09d7bb5be2050a5d099c77b/nodeenv-1.11.0-py2.py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/71/c9/8bce9c6a97c4968d0381d09ae8b8e5a9d8dea292896f37c898fe87da4a71/mdformat_toc-0.5.0-py3-none-any.whl
-      - pypi: https://files.pythonhosted.org/packages/87/42/1be42450362eaa695bf9858963abed16548ad53d64c449b33efbcb67dc79/mystmd-1.13.0-py3-none-any.whl
+      - pypi: https://files.pythonhosted.org/packages/bd/3f/dd906deeee3c8058b2898bf7ee28184be93d36a2bd3a236054d60993b6e3/mystmd-1.15.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/c1/61/ae77d87133bd32c86631dcfb595a24432cec45d868c99b7e9b6b50597bf0/mdformat_simple_breaks-0.1.0-py3-none-any.whl
       - pypi: https://files.pythonhosted.org/packages/d0/89/446044f33aba0348d35e433f56d12206d010a5281a1df54054d4cfb82388/platformdirs-4.12.2-py3-none-any.whl
 packages:
@@ -2801,10 +2801,10 @@ packages:
   requires_dist:
   - mdformat>=0.7.5
   requires_python: '>=3.9'
-- pypi: https://files.pythonhosted.org/packages/87/42/1be42450362eaa695bf9858963abed16548ad53d64c449b33efbcb67dc79/mystmd-1.13.0-py3-none-any.whl
+- pypi: https://files.pythonhosted.org/packages/bd/3f/dd906deeee3c8058b2898bf7ee28184be93d36a2bd3a236054d60993b6e3/mystmd-1.15.0-py3-none-any.whl
   name: mystmd
-  version: 1.13.0
-  sha256: af8eb053e4141dedfdabca2cc310cf8ae79a7014b9f1a529901eac0a9dafbb8d
+  version: 1.15.0
+  sha256: e73374ef4e3bcdbc19c6bd9f6d2c0000872d5f6d2f3e5703e539660a1044e496
   requires_dist:
   - platformdirs>=4.2.2
   - nodeenv>=1.9.1
