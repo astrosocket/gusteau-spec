@@ -167,7 +167,7 @@ Identical to [`/Cosmology.Redshift`](#cosmo-redshift), if present.
 The index of this file.
 Defaults to -1.
 
-A nonnegative value ($i$) signifies that this file is the $i$th file out of [](#header-num_files_per_snapshot) and contains the cells with [`/Cells/Files/$particle_type`](cells-files) `== `$i$.
+A nonnegative value ($i$) signifies that this file is the $i$th file out of [](#header-num_files_per_snapshot) and contains the cells with [`/Cells/Files/$particle_type`](#cells-files) `== `$i$.
 
 A $-1$ signifies that this file is the primary file and contains either the entire dataset (for single-part files) or the virtual dataset (for multi-part files).
 For single-part files, this file is also the only file.
