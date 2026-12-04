@@ -104,13 +104,16 @@ For example, they do not need to load or render particles outside the bounding b
 (header-time)=
 ### `Time `
 
-Snapshot time in internal units or, if not possible, the negative of the scale-factor. 
+Snapshot time in internal units.
+[Tranlators](#Translators) may need to compute this value from the redshift/scale-factor and the cosmology.
+Note that if the necessary cosmology information is not present, assume Planck 2015 [@Planck2015].
 
 :::{admonition}
-:class: caution
-Ideally, this field would be the snapshot time, since the scale-factor information is already carried by `Redshift`.
-However, some simulations, especially older ones, do not output that quantity.
-In those situations, supply the *negative* of the scale-factor for this field.
+:class: warning
+Previous versions of the spec could provide the **negative** of the scale-factor for this field if the snapshot time was not present.
+This was because the time was not computable without assuming a (potentially missing) cosmology.
+
+We have removed this "feature" since it was too confusing and because we now default to Planck 2015.
 :::
 
 (header-run_name)=
